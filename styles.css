@@ -166,7 +166,7 @@ ul {
 }
 
 .nav-link {
-  font-size: 0.875rem;
+  font-size: 0.985rem;
   font-weight: 500;
   color: var(--foreground);
   transition: color 0.2s;
